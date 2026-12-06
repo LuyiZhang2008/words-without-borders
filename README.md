@@ -4,6 +4,8 @@ A little museum of meanings beyond translation. Six exhibits — Chinese, French
 
 Made as the interactive companion to the SJTU English III poster **“Why do we still need to learn languages in the age of AI?”**
 
+**Live site:** <https://luyizhang2008.github.io/words-without-borders/> · **Repo:** <https://github.com/LuyiZhang2008/words-without-borders>
+
 ## Run locally
 
 Double-click `index.html`, or serve the folder:
@@ -28,8 +30,9 @@ Then open <http://localhost:8000>.
 | `index.html` | The whole museum |
 | `404.html` | Friendly fallback for GitHub Pages |
 | `.nojekyll` | Serve files as-is on GitHub Pages |
-| `部署记录.md` | Hosting research and deployment log |
-| `二维码/` | PNG and SVG QR codes for the poster |
+| `部署记录.md` | Hosting research and deployment log (Chinese) |
+| `二维码/` | 1600 px PNG and vector SVG QR codes for the poster |
+| `tools/make_qr.py` | Regenerates both QR codes from a URL |
 
 ## Interaction
 
